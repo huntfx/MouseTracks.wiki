@@ -1,1 +1,36 @@
-It's currently looking a bit bare here, I'll add extra information as and when needed.
+# FAQ
+
+### Is any data uploaded?
+No, all the data stays entirely on your system. The only web requests are to check for updates, but this can be disabled with the `--offline` flag.
+
+### Is this a keylogger?
+Not exactly - the order that keys were pressed is not recorded - only the count, and you can fully disable the keyboard tracking if it makes you uncomfortable.
+
+### Does it work with games that don't run in fullscreen?
+Yes, if an application is being tracked, then the bounds will be set to its window geometry.
+
+### What about FPS games where your mouse gets pulled towards the middle of the screen?
+Only raw mouse data is recorded. If the mouse gets pulled towards the middle of the screen, it'll record exactly that and won't attempt to compensate.
+
+### What about Razer's Heatmaps
+Change resolution and everything breaks, and it can't cope with too much data. This is literally the reason I built the first version back in early 2017.
+<br>
+Too much tracking results in black bars: https://www.reddit.com/r/MouseMovement/comments/6brmhm/4_hours_56_minutes_of_well_damnit_i_forgot_to
+<br>
+Too many clicks results in a red screen: https://assets2.razerzone.com/images/synapse/3c7171cb5dc63e1dbbce93bfc17553b9-starcraft_ii_mouse_clicks_tlo_all.png
+
+### What about IOGraphica?
+It's meant for short term tracking only and doesn't save raw data.
+
+### What about WhatPulse?
+Never used it, but had I learned about it a decade ago I almost certainly would be.
+<br>
+On face value, it seems more "raw stats" based whereas MouseTracks is a mix of art and stats. It also has a paywall.
+
+### Does it cope with vertical / horizontal monitor combinations?
+Yes, it will combine and render to the most common resolution. Specific resolutions can be turned off if required.
+
+### Is there colour blind support?
+I'm aware that the default heatmap is not exactly colour blind friendly, but it was chosen for artistic purposes.
+<br>
+I've tried to include a range of colour maps to pick from, but you can also define your own.
