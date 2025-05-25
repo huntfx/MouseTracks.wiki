@@ -1,5 +1,8 @@
 # FAQ
 
+### Is there any cross platform support?
+Currently only Windows is supported, but there are plans to support more. If you are proficient with coding in any other OS and would like to help out, please let me know.
+
 ### Is any data uploaded?
 No, all the data stays entirely on your system. The only web requests are to check for updates, but this can be disabled with the `--offline` flag.
 
