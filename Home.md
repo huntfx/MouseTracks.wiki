@@ -1,13 +1,13 @@
 # FAQ
 
 ### Is there any cross platform support?
-Currently only Windows is supported, but there are plans to support more. If you are proficient with coding in any other OS and would like to help out, please let me know.
+Currently only Windows is supported, but I would like to support more.<br>If you are proficient with coding in Linux or Mac and would like to help out, please let me know.
 
 ### Is any data uploaded?
 No, all the data stays entirely on your system. The only web requests are to check for updates, but this can be disabled with the `--offline` flag.
 
 ### Is this a keylogger?
-Not exactly - the order that keys were pressed is not recorded - only the count, and you can fully disable the keyboard tracking if it makes you uncomfortable.
+Not exactly - the total count of keys pressed is recorded, but not the order, and you can fully disable the keyboard tracking if that makes you more comfortable.
 
 ### Does it work with games that don't run in fullscreen?
 Yes, if an application is being tracked, then the bounds will be set to its window geometry.
@@ -34,6 +34,15 @@ On face value, it seems more "raw stats" based whereas MouseTracks is a mix of a
 Yes, it will combine and render to the most common resolution. Specific resolutions can be turned off if required.
 
 ### Is there colour blind support?
-I'm aware that the default heatmap is not exactly colour blind friendly, but it was chosen for artistic purposes.
+I'm aware that the default heatmap is the typical not-so-friendly "jet" heatmap, but it was chosen as it looked nice.
 <br>
 I've tried to include a range of colour maps to pick from, but you can also define your own.
+
+### Will it affect battery life?
+Yes, but not massively. If it's something you're worried about, minimise the GUI to prevent it from updating.
+
+### How much storage space does it use?
+Most profiles are just a few MB, a large one can hit 25MB.
+
+### How much memory does it use?
+Average usage will put it somewhere between 500MB - 1GB.
