@@ -6,27 +6,27 @@ Keywords can be combined together to create different effects.
 
 _Note: Currently this is using legacy code - the format may be subject to change in the future._
 
-### Single:
+### Single
 - Dozens of colours are defined as text, but hexadecimal can be used.
 - Supported hex formats: `#RGB`, `#RGBA`, `#RRGGBB`, `#RRGGBBAA`.
 - Examples: `Red`, `Blue`, `#000`, `#FF0000`
 
-### Mixed:
+### Mixed
 - Combine multiple colours to create a mix of them all.
 - Examples: `BlueRed`, `BlackYellowGreen`, `Red#000`
 
-### Modifications:
+### Modifications
 - Apply a modification to a colour.
 - Supported modifiers: `Light`, `Dark`, `Transparent`, `Translucent`, `Opaque`.
 - If multiple modifications are applied, they will work in reverse order.
 - Light and dark are **not** opposites so will not cancel each other out.
 - Examples: `LightBlue`, `DarkLightYellow`
 
-### Transitions:
+### Transitions
 - Use "To" to end the current colour mix and start a new one.
 - Examples: `BlackToWhite`, `RedToGreenToBlue`
 
-### Duplicates:
+### Duplicates
 - Avoid having to type out multiple versions of the same word.
 - It has different effects based on its position.
 - A colour can be duplicated to increase its intensity in a mix. It duplicates with all the modifiers.
