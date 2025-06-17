@@ -7,7 +7,7 @@ Currently only Windows is supported, but I would like to support more.<br>If you
 No, all the data stays entirely on your system. The only web requests are to check for updates, but this can be disabled with the `--offline` flag.
 
 ### Is this a keylogger?
-Not exactly - the total count of keys pressed is recorded, but not the order, and you can fully disable the keyboard tracking if that makes you more comfortable.
+No, the total _count_ of keys pressed is recorded, but not the order, and you can fully disable the keyboard tracking if it makes you more comfortable.
 
 ### Can I set this to load when I start my computer?
 It's an option in the menu: `Preferences > Startup > Start MouseTracks at Login`.
