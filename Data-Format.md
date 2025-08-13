@@ -1,5 +1,3 @@
-# Data Storage Format
-
 This page details how MouseTracks stores its tracking data.
 
 ---
