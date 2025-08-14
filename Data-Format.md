@@ -33,6 +33,19 @@ Inside the zip archive, the data is organized into a hierarchical folder structu
 All of the arrays are either 1D or 2D and stored binary NumPy `.npy` files.
 
 ---
+### Tracking Data Details
+
+The mouse movement (and gamepad thumbstick) data is stored in three main array types: `sequential`, `speed`, and `density`.
+
+* **`sequential` (Track Map):** This array represents the timeline of your mouse movements. A global counter starts at 1 and increments every time the mouse moves to a new pixel. The current value of this counter is written to the NumPy array at the coordinate corresponding to the mouse's current position, overwriting any previous value. To prevent the counter from growing indefinitely, it is periodically compressed by dividing all values by a set factor.
+
+* **`speed` (Speed Map):** This array stores the maximum speed recorded at each pixel. Every time the mouse moves, the distance between the last and current position is calculated. This distance value (representing speed) is then written to the array at the new coordinate, but only if it is higher than the value already stored there.
+
+* **`density` (Position Heatmap):** This array acts as a simple counter for how many times each pixel has been visited. Every time the mouse moves to a new coordinate, the value in the array at that coordinate is incremented by 1. This builds up over time to show which areas of the screen are most frequently used.
+
+These are all stored as separate 2D arrays for each tracked resolution.
+
+---
 
 ### Manual File Parsing
 
@@ -66,4 +79,3 @@ def parse_mtk_file(path_to_mtk_file):
 
 if __name__ == '__main__':
     parse_mtk_file(os.path.expandvars('%APPDATA%/MouseTracks/Profiles/desktop.mtk'))
-
